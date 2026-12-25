@@ -1,0 +1,156 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #130e25;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    background: #211838;
+    padding: 30px;
+    border-radius: 22px;
+    border: 1px solid #7951c9;
+    box-shadow: 0 10px 40px #00000060;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+    font-size: 35px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #bba9e9;
+    margin-bottom: 30px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+input {
+    min-width: 0;
+    flex: 1;
+    padding: 14px;
+    background: #302348;
+    border: 1px solid #9565ec;
+    border-radius: 10px;
+    color: white;
+    outline: none;
+    font-size: 15px;
+}
+
+input::placeholder {
+    color: #b5a6cc;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.add-btn {
+    padding: 12px 20px;
+    background: #8954f6;
+    color: white;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background: #a477ff;
+    transform: scale(1.04);
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #302348;
+    border: 1px solid #45315f;
+    border-radius: 12px;
+    color: white;
+    transition: 0.3s;
+}
+
+li:hover {
+    border-color: #a477ff;
+}
+
+.task-text {
+    flex: 1;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.done {
+    text-decoration: line-through;
+    color: #9285a9;
+}
+
+.delete {
+    background: #64304e;
+    color: #ff829d;
+    padding: 8px 12px;
+}
+
+.delete:hover {
+    background: #dc3865;
+    color: white;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    background: #39265d;
+    color: #d8c7ff;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 22px;
+    font-size: 13px;
+}
+
+.empty {
+    color: #aa9ac5;
+    text-align: center;
+    padding: 20px;
+}
+
+.clear-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    background: transparent;
+    border: 1px solid #8954f6;
+    color: #8954f6;
+}
+
+.clear-btn:hover {
+    background: #8954f6;
+    color: white;
+}
